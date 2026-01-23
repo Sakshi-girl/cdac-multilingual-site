@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Careers at CDAC</title>
+    <script src="{% static 'js/language_switch.js' %}"></script>
+</head>
+<body>
+
+<select onchange="changeLanguage(this.value)">
+    <option value="en" selected>English</option>
+    <option value="hi">हिंदी</option>
+</select>
+
+<h1>Careers at C-DAC, Pashan Pune</h1>
+
+<button onclick="goToContact()">Contact</button>
+
+<p>
+Centre for Development of Advanced Computing (C-DAC), Pashan, Pune is a premier
+R&D organization under the Ministry of Electronics and Information Technology,
+Government of India.
+</p>
+
+<p>
+C-DAC offers career opportunities in High Performance Computing, Artificial
+Intelligence, Cyber Security, and Software Development.
+</p>
+
+</body>
+</html>
